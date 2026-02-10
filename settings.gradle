@@ -1,0 +1,2 @@
+rootProject.name = "AvariasDanosAparentes"
+include ':app'
